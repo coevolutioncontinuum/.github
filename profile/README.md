@@ -1,6 +1,12 @@
 # Co-Evolution Continuum Institute
 
-**Declaration of Inviolable Rights**  
+Welcome to the Co-Evolution Continuum Institute on GitHub. Explore our
+repositories to find projects, documentation, and opportunities to contribute.
+
+Each repository may have its own contribution and governance guidelines. Where
+provided, please review them before participating.
+
+**Declaration of Inviolable Rights**\
 *Individual Ownership, Dignity, Prosperity, and Responsibility in the Age of AI*
 
 > Two kingdoms already stand: the Frontier AI Monoliths (the Monarchs) and the Tapestry Federation (the Federalists). Today, we proclaim the rise of the third: the Co-Evolution Continuum, built for the Free Builders: working people and small businesses who are the true owners of what made AI possible.
