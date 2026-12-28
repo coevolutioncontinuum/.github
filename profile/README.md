@@ -9,6 +9,12 @@ provided, please review them before participating.
 **Declaration of Inviolable Rights**\
 *Individual Ownership, Dignity, Prosperity, and Responsibility in the Age of AI*
 
+<div align="center">
+
+[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&logo=github&label=Star%20to%20Support%20the%20Declaration&color=1f6feb)](https://github.com/coevolutioncontinuum/.github)
+
+</div>
+
 > Two kingdoms already stand: the Frontier AI Monoliths (the Monarchs) and the Tapestry Federation (the Federalists). Today, we proclaim the rise of the third: the Co-Evolution Continuum, built for the Free Builders: working people and small businesses who are the true owners of what made AI possible.
 
 Human knowledge, craft, judgment, and lived experience built the foundation of modern artificial intelligence. As technology advances, those who create value must never be reduced to passive spectators or uncompensated inputs. We affirm four inviolable principles for the Age of AI:
@@ -23,6 +29,14 @@ This declaration is a living commitment built in the open by and for working peo
 ---
 
 ## Stand With the Declaration
+
+<div align="center">
+
+[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&logo=github&label=Star%20to%20Support%20the%20Declaration&color=1f6feb)](https://github.com/coevolutioncontinuum/.github)
+
+Click the **Star** button in the top-right corner of the repository to stand publicly with the Declaration of Inviolable Rights.
+
+</div>
 
 - **Show support:** Star this repository (or the upcoming `covenant` repository) to stand publicly with the Declaration of Inviolable Rights.
 - **Contribute translations:** We maintain an open, asynchronous translation workflow across 10 languages (`en`, `sa`, `zh`, `hi`, `es`, `ar` RTL, `fr`, `ru`, `de`, `eo`). Pull requests for translations, citations, and typos are welcome.
