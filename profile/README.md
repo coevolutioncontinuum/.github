@@ -28,15 +28,18 @@ This declaration is a living commitment built in the open by and for working peo
 
 ---
 
-## Stand With the Declaration
+## ⭐ Stand With the Declaration
 
-<div align="center">
+[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&label=Star%20to%20Support%20the%20Declaration)](https://github.com/coevolutioncontinuum/.github)
 
-[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&logo=github&label=Star%20to%20Support%20the%20Declaration&color=1f6feb)](https://github.com/coevolutioncontinuum/.github)
+**Two clicks to stand with it:**
+1. Click the badge above — it opens the repository.
+2. Click the **☆ Star** button in the top-right corner of that page.
 
-Click the **Star** button in the top-right corner of the repository to stand publicly with the Declaration of Inviolable Rights.
-
-</div>
+Starring is public, free, and reversible. It does not subscribe you to notifications.
+Every star is a visible count of individuals who support individual ownership,
+dignity, prosperity, and responsibility in the age of AI — no king, no single
+point of failure.
 
 - **Show support:** Star this repository (or the upcoming `covenant` repository) to stand publicly with the Declaration of Inviolable Rights.
 - **Contribute translations:** We maintain an open, asynchronous translation workflow across 10 languages (`en`, `sa`, `zh`, `hi`, `es`, `ar` RTL, `fr`, `ru`, `de`, `eo`). Pull requests for translations, citations, and typos are welcome.
