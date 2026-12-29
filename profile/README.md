@@ -11,7 +11,7 @@ provided, please review them before participating.
 
 <div align="center">
 
-[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&logo=github&label=Star%20to%20Support%20the%20Declaration&color=1f6feb)](https://github.com/coevolutioncontinuum/.github)
+[![Click the badge, then Star ☆ top-right to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&logo=github&label=Star%20to%20Support%20the%20Declaration&color=1f6feb)](https://github.com/coevolutioncontinuum/.github)
 
 </div>
 
@@ -30,7 +30,7 @@ This declaration is a living commitment built in the open by and for working peo
 
 ## ⭐ Stand With the Declaration
 
-[![Star to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&label=Star%20to%20Support%20the%20Declaration)](https://github.com/coevolutioncontinuum/.github)
+[![Click the badge, then Star ☆ top-right to Support the Declaration](https://img.shields.io/github/stars/coevolutioncontinuum/.github?style=for-the-badge&label=Star%20to%20Support%20the%20Declaration)](https://github.com/coevolutioncontinuum/.github)
 
 **Two clicks to stand with it:**
 1. Click the badge above — it opens the repository.
